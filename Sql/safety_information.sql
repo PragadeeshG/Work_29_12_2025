@@ -1,0 +1,16 @@
+create table if not exists safety_information(
+safety_info_id bigint not null,
+product_model varchar(255) null,
+hazard_category varchar(255) null,
+risk_decription varchar(255) null,
+severity_level varchar(255) null,
+affected_components varchar(255) null,
+preventive_measures varchar(255) null,
+emergency_instructions varchar(255) null,
+regulatory_standard varchar(255) null,
+recall_reference varchar(255) null,
+issued_by varchar(255) null,
+issued_string varchar(255) null,
+last_reviewed_by varchar(255) null,
+last_reviewed_string varchar(255) null,
+constraint safety_information_pk primary key(safety_info_id));

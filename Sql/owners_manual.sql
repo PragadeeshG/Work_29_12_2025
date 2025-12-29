@@ -1,0 +1,15 @@
+create table if not exists owners_manual(
+manual_id bigint not null,
+product_model varchar(255) null,
+product_category varchar(255) null,
+manual_version varchar(255) null,
+language_code varchar(255) null,
+document_format varchar(255) null,
+total_pages bigint null,
+release_date_string varchar(255) null,
+supported_regions varchar(255) null,
+safety_level varchar(255) null,
+maintenance_interval_months bigint null,
+download_url varchar(255) null,
+status varchar(255) null,
+constraint owners_manual_pk primary key(manual_id));
